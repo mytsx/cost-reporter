@@ -1,0 +1,77 @@
+{
+  "total_cost": 0.4535,
+  "total_calls": 8,
+  "total_input_tokens": 13800,
+  "total_output_tokens": 7900,
+  "avg_input_tokens": 1725.0,
+  "avg_output_tokens": 987.5,
+  "avg_cost_per_call": 0.056688,
+  "cost_by_node": {
+    "node_001": {
+      "total_cost": 0.0684,
+      "calls": 3,
+      "total_tokens": 6800,
+      "avg_cost": 0.0228
+    },
+    "node_002": {
+      "total_cost": 0.216,
+      "calls": 2,
+      "total_tokens": 7200,
+      "avg_cost": 0.108
+    },
+    "node_003": {
+      "total_cost": 0.0041,
+      "calls": 2,
+      "total_tokens": 2700,
+      "avg_cost": 0.00205
+    },
+    "node_004": {
+      "total_cost": 0.165,
+      "calls": 1,
+      "total_tokens": 5000,
+      "avg_cost": 0.165
+    }
+  },
+  "cost_by_model": {
+    "claude-sonnet-4.5": {
+      "total_cost": 0.0684,
+      "calls": 3,
+      "total_tokens": 6800,
+      "provider": "anthropic",
+      "avg_cost": 0.0228
+    },
+    "gpt-4": {
+      "total_cost": 0.216,
+      "calls": 2,
+      "total_tokens": 7200,
+      "provider": "openai",
+      "avg_cost": 0.108
+    },
+    "gpt-3.5-turbo": {
+      "total_cost": 0.0041,
+      "calls": 2,
+      "total_tokens": 2700,
+      "provider": "openai",
+      "avg_cost": 0.00205
+    },
+    "claude-opus-4.6": {
+      "total_cost": 0.165,
+      "calls": 1,
+      "total_tokens": 5000,
+      "provider": "anthropic",
+      "avg_cost": 0.165
+    }
+  },
+  "cost_by_provider": {
+    "anthropic": {
+      "total_cost": 0.2334,
+      "calls": 4,
+      "percentage": 51.47
+    },
+    "openai": {
+      "total_cost": 0.2201,
+      "calls": 4,
+      "percentage": 48.53
+    }
+  }
+}
